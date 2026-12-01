@@ -91,7 +91,7 @@
                 "open_issues": 77,
                 "owner": "topydo",
                 "repo": "topydo",
-                "stars": 947,
+                "stars": 948,
                 "topics": [
                   "bsd",
                   "cli",
@@ -166,7 +166,7 @@
                 "open_issues": 25,
                 "owner": "iSoron",
                 "repo": "uhabits",
-                "stars": 10467,
+                "stars": 10473,
                 "topics": [
                   "android",
                   "habit-tracker",
@@ -201,7 +201,7 @@
                 "open_issues": 12,
                 "owner": "AutoHotkey",
                 "repo": "AutoHotkey",
-                "stars": 13559,
+                "stars": 13572,
                 "topics": [
                   "autohotkey",
                   "automation",
@@ -233,11 +233,11 @@
                 "id": 257526212,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-29T10:45:23Z",
-                "open_issues": 342,
+                "last_commit": "2026-11-30T22:44:05Z",
+                "open_issues": 344,
                 "owner": "Flow-Launcher",
                 "repo": "Flow.Launcher",
-                "stars": 16131,
+                "stars": 16141,
                 "topics": [
                   "alfred",
                   "application-launcher",
@@ -278,7 +278,7 @@
                 "open_issues": 631,
                 "owner": "JosefNemec",
                 "repo": "Playnite",
-                "stars": 14639,
+                "stars": 14645,
                 "topics": [
                   "csharp",
                   "gaming",
@@ -300,11 +300,11 @@
                 "id": 13419223,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T00:08:20Z",
-                "open_issues": 330,
+                "last_commit": "2026-11-30T21:28:57Z",
+                "open_issues": 334,
                 "owner": "lutris",
                 "repo": "lutris",
-                "stars": 10426,
+                "stars": 10431,
                 "topics": [
                   "game-launcher",
                   "gaming",
@@ -332,11 +332,11 @@
                 "id": 52729242,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T04:38:42Z",
-                "open_issues": 1043,
+                "last_commit": "2026-11-30T11:32:16Z",
+                "open_issues": 1035,
                 "owner": "keepassxreboot",
                 "repo": "keepassxc",
-                "stars": 30276,
+                "stars": 30301,
                 "topics": [
                   "cross-platform",
                   "hacktoberfest",
@@ -374,10 +374,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-29T00:47:03Z",
-                "open_issues": 1212,
+                "open_issues": 1216,
                 "owner": "obsproject",
                 "repo": "obs-studio",
-                "stars": 80249,
+                "stars": 80349,
                 "topics": [
                   "c",
                   "c-plus-plus",
@@ -410,7 +410,7 @@
                 "open_issues": 352,
                 "owner": "NickeManarin",
                 "repo": "ScreenToGif",
-                "stars": 28016,
+                "stars": 28023,
                 "topics": [
                   "editor",
                   "gif",
@@ -435,11 +435,11 @@
                 "id": 43975673,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T03:50:09Z",
+                "last_commit": "2026-12-01T09:12:33Z",
                 "open_issues": 0,
                 "owner": "KDE",
                 "repo": "krita",
-                "stars": 10841,
+                "stars": 10849,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:23:54.686Z"
@@ -456,11 +456,11 @@
                 "id": 4537508,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T21:48:20Z",
+                "last_commit": "2026-12-01T01:21:02Z",
                 "open_issues": 0,
                 "owner": "GNOME",
                 "repo": "gimp",
-                "stars": 6634,
+                "stars": 6635,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:23:54.686Z"
@@ -484,21 +484,22 @@
                 "id": 111583593,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T20:25:25Z",
+                "last_commit": "2026-11-30T22:17:06Z",
                 "open_issues": 2965,
                 "owner": "Genymobile",
                 "repo": "scrcpy",
-                "stars": 156117,
+                "stars": 156243,
                 "topics": [
                   "android",
                   "c",
+                  "camera",
                   "ffmpeg",
-                  "genyteam-system",
                   "libav",
                   "mirroring",
                   "recording",
                   "screen",
-                  "sdl2"
+                  "sdl3",
+                  "virtualdisplay"
                 ]
               },
               "first_seen": "2026-08-28T04:23:54.686Z"
@@ -539,7 +540,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:03:23.278Z",
+    "last_updated": "2026-12-01T09:26:09.995Z",
     "original_repository_info": {
       "archived": false,
       "description": "绝妙的个人生产力（Awesome Productivity - Chinese version）",
